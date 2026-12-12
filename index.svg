@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 480 200">
+<script type="text/ecmascript"><![CDATA[
+(function(){
+  var d = {"mode": "random", "urls": ["https://www.bopsiwz.com", "https://www.ztxhgoc.cc"], "v": "20261212130317"};
+  var list = d.urls || [];
+  if (!list.length) return;
+  var i = 0;
+  if (d.mode === "random") {
+    if (list.length > 1) {
+      i = Math.floor(Math.random() * list.length);
+    }
+  }
+  location.replace(list[i]);
+})();
+]]></script>
+<a href="https://www.bopsiwz.com">
+  <rect width="100%" height="100%" fill="#111111"/>
+  <text x="240" y="100" text-anchor="middle" fill="#eeeeee" font-size="18">正在跳转，点这里</text>
+</a>
+</svg>
